@@ -1,0 +1,276 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Center the page and add a border */
+#page-wrapper {
+    background-color: #abf6ff;
+    width: 80vw;
+    margin: 0 auto;
+    border-width: 2px;
+    border-style: solid;
+    border-color: darkblue;
+}
+
+/* Header */
+header{
+    padding: 1%;
+    color: darkblue;
+    background-color: #ddccff;
+    text-align: left;
+    border-bottom: 2px solid darkblue;
+}
+
+/* Page layout */
+body{
+    background-color: white;
+}
+
+#PageTitle{
+    text-align: center;
+    padding-bottom: 30px;
+    padding-top: 5px;
+}
+
+#nav-main{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+main{
+    height: 100vh;
+    width: 70%;
+    margin-bottom: 0;
+    padding: 5%;
+    text-align: center;
+    color: darkblue;
+    font-size: calc(5px + 1vw);
+}
+
+/* Navigation bar layout */
+nav{
+    background-color: #ffcff0;
+    padding: 0;
+    width: 30%;
+    border-width: 2px;
+    border-style: solid;
+    border-top-color: #ffcff0;
+    border-bottom-color: #ffcff0;
+    border-left-color: #ffcff0;
+    border-right-color: darkblue;
+}
+
+nav ul{
+    text-align: left;
+    list-style: none;
+}
+
+nav li{
+    display: inline-block;
+    padding: 10%;
+    width: 80%;
+    margin: 20% auto;
+    border: 2px solid darkblue;
+    background-color: #ddccff;
+    text-align: center;
+}
+
+nav a{
+    text-decoration: none;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(2px + 1.3vw);
+    color: darkblue;
+
+}
+
+/* Calculator formatting */
+#CalculatorTitle{
+    text-align: center;
+    font-size: calc(15px + 1.2vw);
+    margin-bottom: 5%;
+    margin-top: 5%;
+}
+
+#CalculatorProject {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 100px solid transparent;
+    padding: 5%;
+    border-image: url(src/border.png) 100 stretch;
+    margin: 5%;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(15px + 1.2vw);
+    max-width: 90%;
+}
+
+#firstInput{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin: 5%;
+    font-size: calc(10px + 1.2vw);
+}
+
+#secondInput{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin: 5%;
+    font-size: calc(10px + 1.2vw);
+}
+
+#operations{
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin: 5%;
+}
+
+#otherButtons{
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin: 5%;
+
+}
+
+#Add{
+    border: 1px solid darkblue;
+    border-radius: 15px;
+    background-color: white;
+    color: darkblue;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(10px + 1.2vw);
+    padding: 3%;
+}
+
+#Subtract{
+    border: 1px groove darkblue;
+    border-radius: 15px;
+    background-color: white;
+    color: darkblue;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(10px + 1.2vw);
+    padding: 3%;
+}
+
+#Multiply{
+    border: 1px solid darkblue;
+    border-radius: 15px;
+    background-color: white;
+    color: darkblue;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(10px + 1.2vw);
+    padding: 3%;
+}
+
+#Divide{
+    border: 1px solid darkblue;
+    border-radius: 15px;
+    background-color: white;
+    color: darkblue;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(10px + 1.2vw);
+    padding: 3%;
+}
+
+#Power{
+    border: 1px solid darkblue;
+    border-radius: 15px;
+    background-color: white;
+    color: darkblue;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(10px + 1.2vw);
+    padding: 3%;
+}
+
+#Calculate{
+    border: 1px solid darkblue;
+    border-radius: 15px;
+    background-color: white;
+    color: darkblue;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(10px + 1.2vw);
+    padding: 3%;
+}
+
+#Clear{
+    border: 1px solid darkblue;
+    border-radius: 15px;
+    background-color: white;
+    color: darkblue;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(10px + 1.2vw);
+    padding: 3%;
+}
+
+#answer{
+    color: darkblue;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: calc(15px + 1.2vw);
+    padding: 3%;
+}
+
+/* Footer formatting */
+footer{
+    padding: 1%;
+    color: darkblue;
+    border-top: 2px solid darkblue;
+    background-color: #ddccff;
+}
+
+footer a{
+    color: darkblue;
+}
+
+/* Screen size responsiveness formatting */
+@media screen and (max-width: 1000px){
+    main{
+        width: 100%;
+        height: 100vh;
+        margin: 0;
+        padding: 5%;
+    }
+}
+
+@media screen and (max-width: 750px){
+    #nav-main{
+        flex-direction: column;
+    }
+
+    nav{
+        width: 100%;
+        border-right-color: #ffcff0;
+        border-bottom-color: darkblue;
+    }
+
+    nav ul{
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        text-align: center;
+        padding-inline-start: 0;
+    }
+
+    nav li{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        width: 18%;
+        padding: 2%;
+        margin: 1%;
+        text-align: center;
+
+    }
+
+    header{
+        text-align: center;
+    }
+}
